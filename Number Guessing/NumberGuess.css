@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+h1{
+    color: #ff0000;
+    font-size: 3em;
+}
+p{
+    font-size: 1.5em;
+    margin: 20px 0;
+    color: #0000ff;
+}
+#guessInput{
+    padding: 10px;
+    font-size: 1.2em;
+    width: 500px;
+    border: 2px solid #c0b625;
+    border-radius: 5px;
+}
+#guessInput:hover{
+    border-color: #e0fc2c;
+}
+#guessInput:focus{
+    outline: none;
+    border-color: #fc752c;
+}
+button{
+    padding: 10px 20px;
+    font-size: 1.2em;
+    background-color: #289005;
+    color: #def946;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #1e6b04;
+}
+button:active{
+    background-color: #0f3a02;
+}
+#message{
+    font-size: 1.5em;
+    margin-top: 20px;
+    color: #ff0000;
+}

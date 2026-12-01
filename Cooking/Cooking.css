@@ -1,0 +1,90 @@
+.recipe-card {
+	background-color: #ffd500;
+    display: inline-block;
+    margin: 10px;
+    width: 250px;
+    height: 500px;
+    padding: 10px;
+    position: relative;
+    border-radius: 25px;
+}
+button {
+    padding: 2px;
+    text-align:center;
+    font-weight: bold;
+    color:#ff0000;
+    margin: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+button:hover {
+    color:#a70000
+}
+button:active {
+    color:#760404
+}
+header {
+    padding: 20px;
+    text-align: center;
+    font-size: 2em;
+    color: #0000ff;
+}
+h3 {
+    padding: 20px;
+    text-align: center;
+    font-size: 2em;
+    color: #0000ff;
+}
+.Tips-description {
+    padding: 20px;
+    text-align: center;
+    font-size: 1.2em;
+}
+.section-title {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #0000ff;
+}
+.section-description {
+    text-align: center;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+.recipe-description {
+    text-align: center;
+    font-size: 1em;
+    margin-top: 10px;
+}
+.section-description {
+    text-align: center;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+#Spaghetti-Carbonara {top: 0;}
+#Chicken-Tikka-Masala {top: 20px;}
+#Greek-Salad {top: -99px;}
+#Chocolate-Lava-Cake {top: 1px;}
+.recipe-image {
+	width: 200px;
+}
+nav ul {
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	gap: 30px;
+    background-color: #ffbf00;
+    padding: 10px 0;
+    font-size: 2em;
+}
+
+nav a {
+	color: white;
+	text-decoration: none;
+	font-weight: bold;
+	transition: color 0.3s;
+}
+
+nav a:hover {
+	color: #667eea;
+}

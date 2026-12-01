@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature converter</title>
+    <link rel="stylesheet" href="TemperatureConversion.css">
+</head>
+<body>
+    <form>
+        <h1>Temperature converter</h1>
+        <label for="textbox">Enter temperature:</label><br>
+        <input type="number" id="textbox" value="0" placeholder="Enter temperature"><br><br>
+
+        <input type="radio" name="unit" id="CelsiusToFahrenheit" value="fahrenheit">
+        <label for="CelsiusToFahrenheit">Celsius ➡️ Fahrenheit</label><br><br>
+
+        <input type="radio" name="unit" id="FahrenheitToCelsius" value="celsius" checked>
+        <label for="FahrenheitToCelsius">Fahrenheit ➡️ Celsius</label><br><br>
+
+        <input type="radio" name="unit" id="FahrenheitToKelvin" value="kelvin" checked>
+        <label for="FahrenheitToKelvin">Fahrenheit ➡️ Kelvin</label><br><br>
+
+        <input type="radio" name="unit" id="CelsiusToKelvin" value="kelvin">
+        <label for="CelsiusToKelvin">Celsius ➡️ Kelvin</label><br><br>
+
+        <input type="radio" name="unit" id="KelvintoCelsius" value="celsius" checked>
+        <label for="KelvintoCelsius">Kelvin ➡️ Celsius</label><br><br>
+
+        <input type="radio" name="unit" id="KelvinToFahrenheit" value="fahrenheit">
+        <label for="KelvinToFahrenheit">Kelvin ➡️ Fahrenheit</label><br><br>
+
+        <button type="submit" onclick="Convert()">Submit</button>
+        <p id="result"></p>
+    </form>
+    <script src="TemperatureConversion.js"></script>
+</body>
+</html>
